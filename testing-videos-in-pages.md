@@ -1,3 +1,4 @@
 Welcome to the Marcus-Partners wiki!
 
-`<style>.searchie-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .searchie-container iframe, .searchie-container object, .searchie-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='searchie-container'><iframe width="560" height="315" src="https://app.searchie.io/file/ZxN39KrX20/embed" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`
+<video src="https://app.searchie.io/watch/ZxN39KrX20" controls="controls" style="max-width: 730px;">
+</video>
